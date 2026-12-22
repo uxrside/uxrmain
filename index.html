@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="유카리스테오는 자동차 인증 컨설팅을 제공하는 회사입니다."
+    />
+    <title>유카리스테오</title>
+    <link rel="icon" href="assets/logo-mark.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="logo" href="#top" aria-label="유카리스테오 홈">
+          <img src="assets/logo-mark.png" alt="" />
+          <span>유카리스테오</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="메뉴 열기"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+          <a href="#about">회사소개</a>
+          <a href="#projects">업무소개</a>
+          <a href="#contact">Contact</a>
+          <a class="nav-cta" href="#contact">문의하기</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="히어로">
+        <img
+          class="hero-image"
+          src="assets/hero.jpg"
+          alt="자동차 인증 시험실에서 차량을 점검하는 컨설턴트와 기술자"
+        />
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="eyebrow">Creative Studio</p>
+          <h1>인증 전략을 설계합니다.</h1>
+          <p class="hero-lead">
+            유카리스테오는 전략, 기술을 한 흐름으로 연결해 기억에 남는 경험을
+            만듭니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#about">회사 소개</a>
+            <a class="btn btn-ghost" href="#contact">문의</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">회사소개</p>
+            <h2>명확한 메시지,<br />정교한 실행.</h2>
+          </div>
+          <p class="about-copy">
+            우리는 복잡한 문제를 경험으로 단순화하고 바꿉니다. 팀이 함께
+            설계하고, 끝까지 다듬습니다.
+          </p>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>업무소개</h2>
+            </div>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-media">
+                <img
+                  src="assets/project-1.jpg"
+                  alt="미니멀한 오피스 인테리어"
+                />
+              </div>
+              <div class="project-body">
+                <p class="project-meta">SINCE · 2008</p>
+                <h3>Co-Work Office</h3>
+                <p>
+                  오랜 기간동안 인증 업무를 고객과 함께 고민하였습니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img
+                  src="assets/project-2.jpg"
+                  alt="자동차 인증 시험실에 놓인 차량"
+                />
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Business Scope</p>
+                <h3>Homologation</h3>
+                <p>
+                  자동차 인증과 부품 인증을 포함한 자동차의 모든 인증을 지원합니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-media">
+                <img
+                  src="assets/project-3.jpg"
+                  alt="노트북 화면의 자동차 법규 및 규제 지원 자료"
+                />
+              </div>
+              <div class="project-body">
+                <p class="project-meta">Consultancy</p>
+                <h3>Regulations</h3>
+                <p>
+                  자동차 산업 전반의 법규에 대해 자문과 지원을 합니다.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow">Contact</p>
+            <h2>함께 시작해요.</h2>
+            <p>
+              아래의 연락처로 연락주시면 가능한 빠른 시일내에
+              연락드리겠습니다.
+            </p>
+            <ul class="contact-meta">
+              <li>
+                <span>Email</span>
+                <a href="mailto:jh.sim@pishon.kr">jh.sim@pishon.kr</a>
+              </li>
+              <li>
+                <span>Studio</span>
+                <p>서울시 금천구 디지털로 178 가산퍼블릭 A1223호</p>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <label>
+              이름
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              이메일
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>
+              메시지
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <p class="form-status" id="form-status" role="status"></p>
+            <button class="btn btn-primary" type="submit">메시지 보내기</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="유카리스테오" />
+          <p>© 2026 유카리스테오</p>
+        </div>
+        <a href="#top">맨 위로</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
